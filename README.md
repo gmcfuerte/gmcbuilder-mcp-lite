@@ -105,10 +105,9 @@ HTTP 403/415 stops subsequent requests to that base URL until restart.
 
 ## Release status
 
-Initial Lite release: source and package contents inspected and Python
-compiled. Site integration and runtime tests have not been performed.
-Do not treat this initial release as a production integration certification.
+Version **0.1.3** fixes line breaks in the capability-comparison resource; the four tools remain read-only and no Pro editing code is included. The release notes record scoped checks of current CMS read probes and exact MCPB `uv` startup on Windows/Python 3.13.
 
+These checks do not certify graphical-host installation, macOS/Linux, production use or every upstream vendor feature. CMS requests still require the separate GMC Builder extension and its authorized API access; Lite contains no authoring or export endpoints.
 ## Contact
 
 [GMC](https://fuerteventuratv.net/en/cms) · gmcfuerte@gmail.com.
