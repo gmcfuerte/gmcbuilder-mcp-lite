@@ -8,6 +8,7 @@ implementation is absent from this repository.
 
 [![Listed on AllMCPs](https://allmcps.com/api/badge/gmc-builder-mcp-lite)](https://allmcps.com/mcp/gmc-builder-mcp-lite?verify=8e394cba-4695-474c-8797-17f853d501bc)
 [![Listed on mcp.tc](https://mcp.tc/i/gmc-builder-mcp-lite/badge.svg)](https://mcp.tc/i/gmc-builder-mcp-lite)
+[![gmcfuerte/gmcbuilder-mcp-lite MCP server](https://glama.ai/mcp/servers/gmcfuerte/gmcbuilder-mcp-lite/badges/score.svg)](https://glama.ai/mcp/servers/gmcfuerte/gmcbuilder-mcp-lite)
 
 
 ## Lite and Pro
