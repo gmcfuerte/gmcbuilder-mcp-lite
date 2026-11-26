@@ -48,7 +48,7 @@ if its client does not expose a resource browser.
 
 ## Prerequisites
 
-Python 3.10 or newer. GMC Builder installed on the target site: WordPress authoring API (2.0.0+) with an Application Password, or Joomla remote API (2.0.1+) with the shared X-Gmc-Builder-Key. This repository does not distribute GMC Builder. Obtain the CMS product through GMC; no layout-export endpoint is included in Lite.
+Python 3.10 or newer. GMC Builder installed on the target site: WordPress authoring API (2.0.0+) with an Application Password, or Joomla remote API (2.0.1+) with the shared X-Gmc-Builder-Key. This repository does not distribute GMC Builder. Get GMC Builder for [WordPress](https://fuerteventuratv.net/en/cms/wp-gmc-builder) or [Joomla](https://fuerteventuratv.net/en/cms/pkg_gmcbuilder); no layout-export endpoint is included in Lite.
 
 ## Install from GitHub
 
